@@ -16,15 +16,15 @@
     <div class="w-full flex min-h-screen">
         <div class="w-[444px] flex  h-screen">
 
-            <div class="flex  justify-center bg-gray-600 w-[350px] ">
+            <div class="flex  justify-center w-[350px] ">
 
-                <div class=" flex flex-col bg-slate-400 items-center w-85">
-                    <img src="pic/logoWhite 2.png" class="w-50 h-18 flex mt-18" alt="">
-                    <div class="flex mt-[70px] bg-white h-15 rounded-tr-full rounded-br-full w-92 mr-24">
+                <div class=" flex flex-col  items-center w-85">
+                    <img src="pic/logoWhite 2.png" class="w-50 h-18 flex mt-20" alt="">
+                    <div class="flex mt-[76px] bg-[#F2F2F2] h-15 rounded-tr-full rounded-br-full w-92 mr-24">
                         <img src="pic/home-2.png" class="mr-8 mb-auto h-8  w-8 mt-auto " alt="">
-                        <span class="text-[#40189E] font-bold mt-auto mb-auto  cursor-pointer mr-4 text-xl">پیشخوان</span>
+                        <span class="text-[#40189E] font-bold mt-auto mb-auto  cursor-pointer mr-4 text-xl peeshkhan relative">پیشخوان</span>
                     </div>
-                    <div class="flex flex-col bg-slate-900 mt-9 mr-10 w-68 min-h-188">
+                    <div class="flex flex-col  mt-9 mr-10 w-68 min-h-188">
                         <span class="font-bold text-[#E5E5E5] text-2xl">امتحانات</span>
 
                         <div class="flex mt-7 text-[#A69FFF] mr-5">
@@ -84,7 +84,39 @@
         </div>
 
 
-        <div class="w-full bg-white rounded-tr-[60px] rounded-br-[60px]">
+        <div class="w-full bg-[#F2F2F2] rounded-tr-[60px] rounded-br-[60px]">
+
+            <div class="w-[1530px] h-20 bg-white rounded-full flex justify-between mr-[13px] mt-[18px]">
+                <div class="mr-16 flex">
+                    <img class="flex mt-6 w-8 h-8" src="pic/home-3.png" alt="">
+                    <span class="mt-7 size-64 mr-3 text-[#555555] font-bold ">پیشخوان</span>
+                </div>
+
+                <div x-data="{open:false}" class="flex">
+                    <span class="ml-8 mt-auto mb-auto font-bold text-[#555555]">علی امیری, خوش آمدید</span>
+                    <div x-on:click="open = !open" class="bg-[#D9D9D9] w-[64px] h-[64px] rounded-full ml-4 mt-2 cursor-pointer">
+
+                        <div x-show="open">
+                            <!-- <div class="w-8 mr-4 bg-black -mt-5 rounded-tl-full rounded-tr-full absolute">j</div> -->
+
+                            <div class="bg-white w-42 mt-20 flex flex-col h-24 z-50 -mr-28 rounded-xl absolute">
+                             
+                                <div class="flex   rounded-tr-xl rounded-tl-xl cursor-pointer hover:bg-[#d8d8d8] p-3 pr-5">
+                                    <img src="pic/profile.png" alt="">
+                                    <p class="mr-3 text-[#444444]">پروفایل کاربری</p>
+                                </div>
+                          
+                                <div class="flex cursor-pointer rounded-br-xl rounded-bl-xl hover:bg-[#d8d8d8] p-2  pr-5">
+                                    <img src="pic/power.png" class="-mr-1" alt="">
+                                    <p class="mr-2 pt-1 text-[#EE6E62]">خروج</p>
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+                </div>              
+            </div>
 
         </div>
     </div>
